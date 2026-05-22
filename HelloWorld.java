@@ -1,5 +1,5 @@
 public class HelloWorld {
     public static void main(String[] args) {
-        System.out.println("Main Branch Code");
+        System.out.println("Feature Branch Code");
     }
 }
